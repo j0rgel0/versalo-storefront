@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 270">
+<defs>
+ <linearGradient id="paper" x2="1" y2=".2"><stop stop-color="#c14b20"/><stop offset=".08" stop-color="#f0753b"/><stop offset=".27" stop-color="#ff8e52"/><stop offset=".79" stop-color="#ee602f"/><stop offset="1" stop-color="#bc3e1d"/></linearGradient>
+ <linearGradient id="bg" x2=".92" y2="1"><stop stop-color="#fbdfac"/><stop offset="1" stop-color="#f3ad70"/></linearGradient>
+ <clipPath id="disc"><circle cx="229" cy="139" r="37"/></clipPath>
+</defs>
+<path fill="url(#bg)" d="M0 0h460v270H0z"/>
+<path fill="#fff7db" opacity=".26" d="M0 0h167L0 220zm187 0h35L13 270H0v-24z"/>
+<path d="M164 237l176-44 120 3v34l-167 17z" fill="#9c4825" opacity=".22"/>
+<ellipse cx="233" cy="238" rx="87" ry="9" opacity=".26" fill="#743716"/>
+<g transform="rotate(-7 230 137)">
+<path fill="#aa3d1e" d="M163 32h128l15 40 12 160-15 6H151l8-160z"/>
+<path fill="url(#paper)" d="M157 24h139l-3 27 4 25 8 145-3 16H150l-2-14 11-147 2-26z"/>
+<path fill="#f79553" d="M157 24h139v4H157zM161 53l132-2v3H161z"/>
+<path d="M158 37h136m-135 5h135M158 225h134" stroke="#a4381d" opacity=".55"/>
+<path fill="#ffe9bc" d="M175 67h108l3 139H170z"/>
+<g clip-path="url(#disc)"><path fill="#f8b453" d="M183 98h90v88h-90z"/><circle cx="235" cy="123" r="14" fill="#fff6d2"/><path d="M184 165l30-39 27 23 31-28v64h-88" fill="#518057"/><path d="M181 179q33-54 91-34v40h-91z" fill="#113f34"/><path d="M192 174q34-36 72-25m-65 29q32-31 64-23m-54 25q20-20 49-20" stroke="#efc688" fill="none" stroke-width="2"/></g>
+<g fill="#183d32" text-anchor="middle"><text x="229" y="91" font-family="Georgia,serif" font-size="22" font-weight="bold" letter-spacing="-1">finca sur</text><text x="229" y="194" font-size="9" font-weight="bold" letter-spacing="2" font-family="Arial,sans-serif">OAXACA</text></g></g>
+<g fill="#64391f" stroke="#f2a663" stroke-width="1.6"><ellipse cx="111" cy="199" rx="13" ry="8" transform="rotate(32 111 199)"/><path d="M100 193q12 0 21 12" fill="none"/><ellipse cx="355" cy="212" rx="12" ry="8" transform="rotate(-26 355 212)"/><path d="M344 217q10-1 22-10" fill="none"/><ellipse cx="332" cy="229" rx="11" ry="7"/><path d="M322 229q10-4 21 0" fill="none"/></g></svg>
