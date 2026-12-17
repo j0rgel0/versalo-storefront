@@ -22,7 +22,10 @@ let completed = false;
 function validate(field) {
   let message = "";
   if (!field.value.trim()) message = "Enter your " + field.name + ".";
-  else if (field.type === "email" && (!field.validity.valid || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(field.value))) {
+  else if (field.type === "email" && (
+    !field.validity.valid ||
+    !/^[^@.\s]+(?:\.[^@.\s]+)*@[^@.\s]+(?:\.[^@.\s]+)+$/.test(field.value)
+  )) {
     message = "Use a complete email address, like name@example.com.";
   }
   document.getElementById(field.id + "-error").textContent = message;
